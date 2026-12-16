@@ -1,0 +1,2 @@
+N_x,N_y,M,python_loop_ms,numpy_vec_ms,speedup,max_diff
+50,50,200,587.87,6.91,85.09,1.665e-16
